@@ -1,0 +1,39 @@
+Copyright (c) 2026 Rodrigo Torquato Mazzoli - In Hoc Signo Ludimus. All rights reserved.
+
+All games, code, story, text, design and other intellectual property by
+In Hoc Signo Ludimus are the exclusive property of Rodrigo Torquato Mazzoli.
+This repository may be read and the game played online, but nothing in it
+that belongs to the studio may be copied, modified or redistributed without
+prior written permission.
+
+Exception — third-party and previously licensed material keeps its own
+license and credit (see CREDITOS.txt):
+
+- Character 3D models used as a base: the original hero and heroine models
+  by Clint Bellanger in the Flare project (flare-game, art_src/characters),
+  licensed under Creative Commons Attribution-ShareAlike 3.0 (CC-BY-SA 3.0).
+    https://flarerpg.org
+    https://github.com/flareteam/flare-game
+    https://creativecommons.org/licenses/by-sa/3.0/
+  Character art rendered from those models, and new pieces modeled on the
+  same skeleton (as documented in CREDITOS.txt), remain under CC-BY-SA 3.0
+  because of that license's ShareAlike terms. The jackal and hyena, modeled
+  for this game as part of the same set, are also under CC-BY-SA 3.0 as
+  stated in CREDITOS.txt.
+
+- Scene textures from ambientCG.com (CC0), used on the scenery 3D models
+  rendered in Blender.
+
+- Title screen painting: Charles-Philippe Larivière, "Bataille de
+  Montgisard, 25 novembre 1177" (1842), Galerie des Croisades, Château de
+  Versailles. Public domain.
+
+- Music and sound effects from Flare, under CC-BY-SA 3.0, CC-BY 3.0 or CC0
+  as listed per author in CREDITOS.txt. Sounds synthesized for this game
+  (sino.mp3, aco.mp3, baque.mp3) belong to the studio.
+
+- Fonts Pirata One (Rodrigo Fuenzalida and Nicolás Massi) and Alegreya /
+  Alegreya SC (Juan Pablo del Peral, Huerta Tipográfica): SIL Open Font
+  License 1.1 (files in assets/fontes).
+
+The Flare engine code (GNU GPL v3) is not included in this repository.
